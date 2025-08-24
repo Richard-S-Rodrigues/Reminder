@@ -1,0 +1,44 @@
+# .NET build artifacts
+bin/
+obj/
+out/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code settings
+.vscode/
+
+# Rider IDE files
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# NuGet packages and cache
+*.nupkg
+packages/
+.nuget/
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+*.trx
+
+# Temporary files
+*.tmp
+*.swp
+
+# User secrets
+secrets.json
+
+# Exclude local settings and launch profiles
+appsettings.Development.json
+launchSettings.json
